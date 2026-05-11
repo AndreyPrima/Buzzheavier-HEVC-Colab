@@ -24,7 +24,7 @@ A Jupyter notebook that automates batch-downloading video files from BuzzHeavier
 
 1. Open the notebook directly in Colab using the badge below.
    
-   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github.com/AndreyPrima/Buzzheavier-HEVC-Colab/blob/main/main.ipynb)  
+   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndreyPrima/Buzzheavier-HEVC-Colab/blob/main/main.ipynb)
 
 3. Modify the configuration in the **"Settings"** cell:
    - `INPUT_TARGETS` – List of file IDs, full URLs, or magnet links.
